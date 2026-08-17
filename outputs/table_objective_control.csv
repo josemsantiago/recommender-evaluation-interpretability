@@ -1,0 +1,2 @@
+explicit_ndcg,implicit_ndcg,popularity_ndcg,gain_from_objective,factors,iterations
+0.0382968548395619,0.10852518501925637,0.09169568529662933,0.07022833017969447,32,10

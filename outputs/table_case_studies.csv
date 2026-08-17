@@ -1,0 +1,13 @@
+kind,user,item,product,category,actual_rating,predicted_rating,error,user_history_in_train,item_ratings_in_train,item_popularity_pct
+successful,A4NMC6IOKA6IF,B00G052NFE,SALE - Best Natural Vitamin C Serum for Your Face with Vitamin E + Hya,Combinations,5.0,5.0,0.0,4,6,0.4566088699137405
+successful,A3RVXETG2AXVT0,B00B53KQDW,Bundle Monster Nail Art Stamping Plates Zippered Cosmetic Synthetic Le,Nail Art Equipment,5.0,4.857142857142857,-0.14285714285714324,0,7,0.5478783654265051
+successful,A27OOFFSP5UDHF,B000GCKCDW,Profoot Care Heel Rescue Superior Moisturizing Foot Cream 16 Oz,Lotions,5.0,4.8,-0.20000000000000018,0,10,0.70728413348436
+catastrophic,A31EW5DKOZF2WB,B001ET7M84,"Earth Therapeutics Foot Therapy Moisturizing Foot Socks, 1 Pair (Pack ",Moisturizing Gloves,1.0,4.75,3.75,11,4,0.19665417792105952
+catastrophic,A25FX4RJOHPQ5O,B0028RC5N8,Urban Decay Eyeshadow Primer Potion .34 fl oz (10 ml),Concealer & Base,1.0,4.365853658536586,3.3658536585365857,6,41,0.9487235340245709
+catastrophic,A2V4DB9LP6AUHR,B00188IFHS,WEN by Chaz Dean Lavender Cleansing Conditioner 16 oz,Conditioners,1.0,4.1265822784810124,3.1265822784810124,4,79,0.9813975777642241
+unscoreable_cold_start,A3UBDVOL5UDIIB,B00GLS58SO,"John Frieda Precision Foam Hair Color, Glosser Cool Blonde, 6 Fluid Ou",Highlights,3.0,4.180826334463228,1.1808263344632284,5,0,0.0
+unscoreable_cold_start,A250RUL0S744OM,B00IZQ66V8,MATRIXYL 3000 - Best Anti-Aging Moisturiser with Matrixyl 3000 - Hypo-,Oils & Serums,5.0,4.180826334463228,-0.8191736655367716,1,0,0.0
+unscoreable_cold_start,A2BRGH3B5EN6VB,B0000CC64W,Olay Regenerist Daily Regenerating Serum - Fragrance Free Moisturizer ,Fluids,5.0,4.323529411764706,-0.6764705882352944,0,102,0.9927245795939705
+head_of_catalogue,AWR80FA3IQ633,B001OMI93S,"Neutrogena Ageless Essentials Continuous Hydration, Night, 1.7 Ounce",Oils & Serums,5.0,4.375886524822695,-0.624113475177305,2,141,0.9966890302343818
+head_of_catalogue,ACT7UWXQSZ3EV,B006L1DNWY,15pcs Nail Art Painting Pen Brush,Nail Art Equipment,5.0,4.333333333333333,-0.666666666666667,0,243,0.999302953733554
+head_of_catalogue,A1U2HFSCT74J1R,B004D24818,"Neutrogena Rapid Wrinkle Repair Eye, 0.5  Ounce",Fluids,5.0,3.8537735849056602,-1.1462264150943398,11,212,0.9989108652086782

@@ -1,0 +1,9 @@
+persona,n_users,median_ratings,mean_rating_given,median_tenure_days,mean_category_entropy
+low activity / low mainstreamness,3032,3.0,4.183421284080914,74.0,1.1848648993368454
+high activity / high mainstreamness,2769,10.0,4.171403911163075,593.0,2.875773907584037
+high activity / mid mainstreamness,2407,9.0,4.188823924628046,415.0,2.8512404439188965
+mid activity / mid mainstreamness,2347,5.0,4.170736705419279,238.0,2.10697066701674
+mid activity / low mainstreamness,2144,5.0,4.203218283582089,259.0,2.09209470411183
+mid activity / high mainstreamness,2055,5.0,4.1826277372262775,228.0,2.0458539428445883
+low activity / mid mainstreamness,1792,4.0,4.168303571428571,141.0,1.4471749259293492
+low activity / high mainstreamness,1722,4.0,4.156987998451413,128.5,1.3654801552620242

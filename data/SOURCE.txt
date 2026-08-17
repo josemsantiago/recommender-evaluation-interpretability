@@ -1,0 +1,62 @@
+Dataset: Amazon product ratings and reviews, Beauty category
+Assignment source: https://www.kaggle.com/datasets/skillsmuggler/amazon-ratings
+Origin used here: Stanford SNAP / UCSD, McAuley lab category files
+             https://snap.stanford.edu/data/web-Amazon.html
+Reference: McAuley, J., Targett, C., Shi, Q., & van den Hengel, A. (2015).
+           Image-based recommendations on styles and substitutes. SIGIR '15.
+           He, R., & McAuley, J. (2016). Ups and downs: Modeling the visual
+           evolution of fashion trends. WWW '16.
+Retrieved on: 2026-08-17, by anonymous HTTPS from snap.stanford.edu.
+
+WHY NOT KAGGLE. The brief names the Kaggle mirror "skillsmuggler/amazon-ratings".
+That mirror is credential-gated and the local Kaggle token was quarantined by a
+security process on 2026-08-17, so it could not be read. The Kaggle entry is a
+republication of the McAuley category file with a header row added; the origin
+file was downloaded instead and verified to carry the identical shape the mirror
+documents, 2,023,070 rows by 4 columns. The brief's requirement that every source
+be downloadable is better met by the origin, which needs no account.
+
+Files (none tracked; .gitignore excludes the directory's contents):
+  ratings_Beauty.csv          82,432,164 bytes  MD5 8d933dae79f7d5156d3368dcfe6cee84
+  meta_Beauty.json.gz         99,156,148 bytes  MD5 f018e35b6c0d58f9737f0556af0cfb1e
+  reviews_Beauty_5.json.gz    44,819,276 bytes  MD5 5d2ccdcd86641efcfbae344317c10829
+
+ratings_Beauty.csv holds 2,023,070 interactions with no header row: user id,
+product id (ASIN), rating 1-5, and a Unix timestamp. It is the interaction log.
+
+meta_Beauty.json.gz holds 259,204 products as Python dict literals, one per line,
+NOT strict JSON, so it is parsed with ast.literal_eval rather than json.loads.
+Field coverage: categories 100.0%, imUrl 100.0%, title 99.8%, salesRank 98.0%,
+description 90.5%, related 80.2%, price 73.3%, brand 49.4%. This supplies the
+product metadata the brief asks for, and the missing 26.7% of prices and 50.6%
+of brands are treated as missing rather than imputed away.
+
+reviews_Beauty_5.json.gz holds 198,502 reviews restricted to the 5-core subset,
+each with reviewText, summary, overall, and a helpful vote pair. This is the only
+source of user language in the project and is what the qualitative section reads.
+
+WHAT THIS DATA CANNOT SUPPORT, stated before any analysis is built on it:
+  - No demographics. There is no age, gender, location or any protected
+    attribute, so fairness cannot be measured across demographic groups. Group
+    fairness here is measured across BEHAVIOURAL segments (activity decile,
+    tenure, catalogue-popularity exposure) and is labelled as such throughout.
+  - No clicks, no purchases, no prices paid, no sessions. Every interaction is an
+    explicit star rating left after the fact. Click-through and conversion cannot
+    be observed; where the brief asks for them the report says so and reports the
+    rating-based analogue instead of inventing the metric.
+  - No live users. An online A/B test cannot be run on a historical log. The test
+    in this project is an OFFLINE replay with randomised user assignment on a
+    temporal holdout, which is a different and weaker instrument, and the report
+    treats it as such rather than as a live experiment.
+  - No interviews and no surveys. The brief asks for 20-30 user interviews and
+    in-app Likert surveys. Those cannot be conducted retrospectively and will not
+    be simulated, because invented quotations presented as participant data are
+    fabricated evidence. The qualitative section instead performs thematic and
+    sentiment analysis on the 198,502 real review texts, which is genuine user
+    language collected at the time of use.
+
+Integrity checks asserted in src/data.py on every run: each file's MD5 matches
+the value above before it is read; ratings_Beauty.csv is exactly 2,023,070 x 4;
+every rating is in {1,2,3,4,5}; every timestamp parses to a date between 1996 and
+2014; and every ASIN in the ratings file that also appears in the metadata joins
+on exactly one product record.

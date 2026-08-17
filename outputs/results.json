@@ -1,0 +1,1364 @@
+{
+  "seed": 20260817,
+  "quick": false,
+  "funnel": [
+    {
+      "stage": "All interactions",
+      "k": 0,
+      "interactions": 2023070,
+      "users": 1210271,
+      "items": 249274,
+      "share_kept": 1.0,
+      "density": 7e-06
+    },
+    {
+      "stage": "2-core",
+      "k": 2,
+      "interactions": 1004634,
+      "users": 290116,
+      "items": 97416,
+      "share_kept": 0.496589,
+      "density": 3.6e-05
+    },
+    {
+      "stage": "3-core",
+      "k": 3,
+      "interactions": 572730,
+      "users": 109724,
+      "items": 45907,
+      "share_kept": 0.283099,
+      "density": 0.000114
+    },
+    {
+      "stage": "5-core",
+      "k": 5,
+      "interactions": 198502,
+      "users": 22363,
+      "items": 12101,
+      "share_kept": 0.098119,
+      "density": 0.000734
+    },
+    {
+      "stage": "10-core",
+      "k": 10,
+      "interactions": 28798,
+      "users": 1340,
+      "items": 733,
+      "share_kept": 0.014235,
+      "density": 0.029319
+    }
+  ],
+  "cohort": {
+    "interactions": 198502,
+    "users": 22363,
+    "items": 12101,
+    "density": 0.000734,
+    "mean_rating": 4.190391,
+    "share_five_star": 0.576977,
+    "median_per_user": 6.0,
+    "median_per_item": 9.0,
+    "top1pct_item_share": 0.104755,
+    "first_date": "2002-06-12",
+    "last_date": "2014-07-23"
+  },
+  "raw": {
+    "interactions": 2023070,
+    "users": 1210271,
+    "items": 249274,
+    "share_users_single_rating": 0.733225,
+    "mean_rating": 4.149036,
+    "share_five_star": 0.617241
+  },
+  "split": {
+    "train": 138951,
+    "val": 19851,
+    "test": 39700,
+    "train_end": "2013-12-27",
+    "test_start": "2014-03-07"
+  },
+  "cold_start_exposure": {
+    "share_users": 0.620126,
+    "share_items": 0.691537,
+    "share_rows": 0.422997
+  },
+  "metadata": {
+    "products_matched": 12101,
+    "share_with_price": 0.951657,
+    "share_with_brand": 0.828113,
+    "share_with_description": 0.983142,
+    "distinct_leaf_categories": 220
+  },
+  "content_space": {
+    "items": 12101,
+    "features": 3533
+  },
+  "ranking": [
+    {
+      "model": "Most popular",
+      "ndcg@5": 0.06923,
+      "ndcg@10": 0.091696,
+      "ndcg@20": 0.118198,
+      "precision@5": 0.039608,
+      "precision@10": 0.03402,
+      "precision@20": 0.027217,
+      "recall@5": 0.083997,
+      "recall@10": 0.144822,
+      "recall@20": 0.230823,
+      "map@5": 0.090387,
+      "map@10": 0.097335,
+      "map@20": 0.096269,
+      "hit@5": 0.160566,
+      "hit@10": 0.247277,
+      "hit@20": 0.343464,
+      "mrr": 0.115712,
+      "n_users": 9180,
+      "n_scoreable": 5362,
+      "share_scoreable": 0.584096,
+      "coverage": 0.173042,
+      "novelty": 11.536995,
+      "popularity_lift": 4.640945,
+      "gini_exposure": 0.419985,
+      "intra_list_diversity": 0.979792
+    },
+    {
+      "model": "Item-kNN",
+      "ndcg@5": 0.340232,
+      "ndcg@10": 0.380996,
+      "ndcg@20": 0.389059,
+      "precision@5": 0.194924,
+      "precision@10": 0.127647,
+      "precision@20": 0.06909,
+      "recall@5": 0.454668,
+      "recall@10": 0.557895,
+      "recall@20": 0.580453,
+      "map@5": 0.30592,
+      "map@10": 0.321105,
+      "map@20": 0.322535,
+      "hit@5": 0.498693,
+      "hit@10": 0.570697,
+      "hit@20": 0.583333,
+      "mrr": 0.305021,
+      "n_users": 9180,
+      "n_scoreable": 5362,
+      "share_scoreable": 0.584096,
+      "coverage": 0.984752,
+      "novelty": 14.060682,
+      "popularity_lift": 1.206896,
+      "gini_exposure": 0.287726,
+      "intra_list_diversity": 0.974826
+    },
+    {
+      "model": "ALS matrix factorisation",
+      "ndcg@5": 0.092711,
+      "ndcg@10": 0.108525,
+      "ndcg@20": 0.127209,
+      "precision@5": 0.048562,
+      "precision@10": 0.03512,
+      "precision@20": 0.024771,
+      "recall@5": 0.106423,
+      "recall@10": 0.150856,
+      "recall@20": 0.212222,
+      "map@5": 0.11612,
+      "map@10": 0.119452,
+      "map@20": 0.117689,
+      "hit@5": 0.184641,
+      "hit@10": 0.24488,
+      "hit@20": 0.318083,
+      "mrr": 0.138244,
+      "n_users": 9180,
+      "n_scoreable": 5362,
+      "share_scoreable": 0.584096,
+      "coverage": 0.873922,
+      "novelty": 13.299318,
+      "popularity_lift": 1.855288,
+      "gini_exposure": 0.410636,
+      "intra_list_diversity": 0.970706
+    },
+    {
+      "model": "Content-based",
+      "ndcg@5": 0.064129,
+      "ndcg@10": 0.075445,
+      "ndcg@20": 0.092941,
+      "precision@5": 0.034357,
+      "precision@10": 0.025479,
+      "precision@20": 0.019826,
+      "recall@5": 0.070437,
+      "recall@10": 0.102701,
+      "recall@20": 0.159924,
+      "map@5": 0.085092,
+      "map@10": 0.089248,
+      "map@20": 0.08975,
+      "hit@5": 0.129847,
+      "hit@10": 0.177669,
+      "hit@20": 0.253704,
+      "mrr": 0.104898,
+      "n_users": 9180,
+      "n_scoreable": 5362,
+      "share_scoreable": 0.584096,
+      "coverage": 0.97996,
+      "novelty": 14.191964,
+      "popularity_lift": 0.995295,
+      "gini_exposure": 0.294223,
+      "intra_list_diversity": 0.916707
+    },
+    {
+      "model": "Hybrid",
+      "ndcg@5": 0.09387,
+      "ndcg@10": 0.110104,
+      "ndcg@20": 0.129901,
+      "precision@5": 0.049281,
+      "precision@10": 0.035664,
+      "precision@20": 0.025441,
+      "recall@5": 0.106012,
+      "recall@10": 0.151674,
+      "recall@20": 0.216754,
+      "map@5": 0.117761,
+      "map@10": 0.121487,
+      "map@20": 0.119441,
+      "hit@5": 0.185403,
+      "hit@10": 0.246514,
+      "hit@20": 0.32244,
+      "mrr": 0.139903,
+      "n_users": 9180,
+      "n_scoreable": 5362,
+      "share_scoreable": 0.584096,
+      "coverage": 0.908861,
+      "novelty": 13.392118,
+      "popularity_lift": 1.783007,
+      "gini_exposure": 0.394039,
+      "intra_list_diversity": 0.963021
+    },
+    {
+      "model": "Neural MF",
+      "ndcg@5": 0.018695,
+      "ndcg@10": 0.028739,
+      "ndcg@20": 0.046124,
+      "precision@5": 0.011699,
+      "precision@10": 0.011819,
+      "precision@20": 0.012538,
+      "recall@5": 0.02533,
+      "recall@10": 0.052493,
+      "recall@20": 0.109692,
+      "map@5": 0.024724,
+      "map@10": 0.030902,
+      "map@20": 0.035786,
+      "hit@5": 0.055991,
+      "hit@10": 0.106427,
+      "hit@20": 0.200327,
+      "mrr": 0.047081,
+      "n_users": 9180,
+      "n_scoreable": 5362,
+      "share_scoreable": 0.584096,
+      "coverage": 0.360373,
+      "novelty": 14.720197,
+      "popularity_lift": 0.531176,
+      "gini_exposure": 0.532964,
+      "intra_list_diversity": 0.979274
+    }
+  ],
+  "rating_accuracy": [
+    {
+      "rmse": 1.304252,
+      "mae": 0.976518,
+      "n": 16793,
+      "share": 0.422997,
+      "model": "Most popular"
+    },
+    {
+      "rmse": 1.304252,
+      "mae": 0.976518,
+      "n": 16793,
+      "share": 0.422997,
+      "model": "Item-kNN"
+    },
+    {
+      "rmse": 1.309977,
+      "mae": 0.966198,
+      "n": 16793,
+      "share": 0.422997,
+      "model": "ALS matrix factorisation"
+    },
+    {
+      "rmse": 1.272854,
+      "mae": 0.945632,
+      "n": 16793,
+      "share": 0.422997,
+      "model": "Content-based"
+    },
+    {
+      "rmse": 1.237829,
+      "mae": 0.935003,
+      "n": 16793,
+      "share": 0.422997,
+      "model": "Hybrid"
+    },
+    {
+      "rmse": 1.358288,
+      "mae": 0.956699,
+      "n": 16793,
+      "share": 0.422997,
+      "model": "Neural MF"
+    }
+  ],
+  "objective_control": {
+    "explicit_ndcg": 0.038297,
+    "implicit_ndcg": 0.108525,
+    "popularity_ndcg": 0.091696,
+    "gain_from_objective": 0.070228,
+    "factors": 32,
+    "iterations": 10
+  },
+  "protocol": [
+    {
+      "model": "Most popular",
+      "ndcg_loo": 0.161793,
+      "ndcg_temporal": 0.091696,
+      "gap": 0.070098,
+      "scoreable_loo": 0.997532,
+      "scoreable_temporal": 0.584096
+    },
+    {
+      "model": "Item-kNN",
+      "ndcg_loo": 0.587775,
+      "ndcg_temporal": 0.380996,
+      "gap": 0.20678,
+      "scoreable_loo": 0.997532,
+      "scoreable_temporal": 0.584096
+    },
+    {
+      "model": "ALS matrix factorisation",
+      "ndcg_loo": 0.321642,
+      "ndcg_temporal": 0.108525,
+      "gap": 0.213116,
+      "scoreable_loo": 0.997532,
+      "scoreable_temporal": 0.584096
+    },
+    {
+      "model": "Neural MF",
+      "ndcg_loo": 0.040296,
+      "ndcg_temporal": 0.028739,
+      "gap": 0.011557,
+      "scoreable_loo": 0.997532,
+      "scoreable_temporal": 0.584096
+    }
+  ],
+  "omnibus": {
+    "friedman": {
+      "test": "friedman",
+      "statistic": 11995.385236,
+      "p": 0.0,
+      "k": 6,
+      "n": 9180
+    },
+    "rm_anova": {
+      "test": "rm-anova",
+      "F": 3773.899829,
+      "p": 0.0,
+      "df_condition": 5,
+      "df_error": 45895,
+      "partial_eta_sq": 0.291356
+    },
+    "n_users": 9180
+  },
+  "pairwise": [
+    {
+      "model_a": "Most popular",
+      "model_b": "Item-kNN",
+      "mean_a": 0.091696,
+      "mean_b": 0.380996,
+      "mean_diff": -0.2893,
+      "cohen_dz": -0.81774,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0,
+      "p_raw": 0.0,
+      "p_adj": 0.0,
+      "significant": true
+    },
+    {
+      "model_a": "Most popular",
+      "model_b": "ALS matrix factorisation",
+      "mean_a": 0.091696,
+      "mean_b": 0.108525,
+      "mean_diff": -0.016829,
+      "cohen_dz": -0.074987,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0,
+      "p_raw": 0.0,
+      "p_adj": 0.0,
+      "significant": true
+    },
+    {
+      "model_a": "Most popular",
+      "model_b": "Content-based",
+      "mean_a": 0.091696,
+      "mean_b": 0.075445,
+      "mean_diff": 0.016251,
+      "cohen_dz": 0.063887,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0,
+      "p_raw": 0.0,
+      "p_adj": 0.0,
+      "significant": true
+    },
+    {
+      "model_a": "Most popular",
+      "model_b": "Hybrid",
+      "mean_a": 0.091696,
+      "mean_b": 0.110104,
+      "mean_diff": -0.018408,
+      "cohen_dz": -0.079738,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0,
+      "p_raw": 0.0,
+      "p_adj": 0.0,
+      "significant": true
+    },
+    {
+      "model_a": "Most popular",
+      "model_b": "Neural MF",
+      "mean_a": 0.091696,
+      "mean_b": 0.028739,
+      "mean_diff": 0.062956,
+      "cohen_dz": 0.289251,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0,
+      "p_raw": 0.0,
+      "p_adj": 0.0,
+      "significant": true
+    },
+    {
+      "model_a": "Item-kNN",
+      "model_b": "ALS matrix factorisation",
+      "mean_a": 0.380996,
+      "mean_b": 0.108525,
+      "mean_diff": 0.27247,
+      "cohen_dz": 0.769831,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0,
+      "p_raw": 0.0,
+      "p_adj": 0.0,
+      "significant": true
+    },
+    {
+      "model_a": "Item-kNN",
+      "model_b": "Content-based",
+      "mean_a": 0.380996,
+      "mean_b": 0.075445,
+      "mean_diff": 0.305551,
+      "cohen_dz": 0.849994,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0,
+      "p_raw": 0.0,
+      "p_adj": 0.0,
+      "significant": true
+    },
+    {
+      "model_a": "Item-kNN",
+      "model_b": "Hybrid",
+      "mean_a": 0.380996,
+      "mean_b": 0.110104,
+      "mean_diff": 0.270892,
+      "cohen_dz": 0.765631,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0,
+      "p_raw": 0.0,
+      "p_adj": 0.0,
+      "significant": true
+    },
+    {
+      "model_a": "Item-kNN",
+      "model_b": "Neural MF",
+      "mean_a": 0.380996,
+      "mean_b": 0.028739,
+      "mean_diff": 0.352256,
+      "cohen_dz": 0.954201,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0,
+      "p_raw": 0.0,
+      "p_adj": 0.0,
+      "significant": true
+    },
+    {
+      "model_a": "ALS matrix factorisation",
+      "model_b": "Content-based",
+      "mean_a": 0.108525,
+      "mean_b": 0.075445,
+      "mean_diff": 0.033081,
+      "cohen_dz": 0.132139,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0,
+      "p_raw": 0.0,
+      "p_adj": 0.0,
+      "significant": true
+    },
+    {
+      "model_a": "ALS matrix factorisation",
+      "model_b": "Hybrid",
+      "mean_a": 0.108525,
+      "mean_b": 0.110104,
+      "mean_diff": -0.001578,
+      "cohen_dz": -0.01761,
+      "p_t": 0.091591,
+      "p_wilcoxon": 0.039788,
+      "p_raw": 0.039788,
+      "p_adj": 0.039788,
+      "significant": true
+    },
+    {
+      "model_a": "ALS matrix factorisation",
+      "model_b": "Neural MF",
+      "mean_a": 0.108525,
+      "mean_b": 0.028739,
+      "mean_diff": 0.079786,
+      "cohen_dz": 0.324804,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0,
+      "p_raw": 0.0,
+      "p_adj": 0.0,
+      "significant": true
+    },
+    {
+      "model_a": "Content-based",
+      "model_b": "Hybrid",
+      "mean_a": 0.075445,
+      "mean_b": 0.110104,
+      "mean_diff": -0.034659,
+      "cohen_dz": -0.151857,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0,
+      "p_raw": 0.0,
+      "p_adj": 0.0,
+      "significant": true
+    },
+    {
+      "model_a": "Content-based",
+      "model_b": "Neural MF",
+      "mean_a": 0.075445,
+      "mean_b": 0.028739,
+      "mean_diff": 0.046705,
+      "cohen_dz": 0.222507,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0,
+      "p_raw": 0.0,
+      "p_adj": 0.0,
+      "significant": true
+    },
+    {
+      "model_a": "Hybrid",
+      "model_b": "Neural MF",
+      "mean_a": 0.110104,
+      "mean_b": 0.028739,
+      "mean_diff": 0.081364,
+      "cohen_dz": 0.327206,
+      "p_t": 0.0,
+      "p_wilcoxon": 0.0,
+      "p_raw": 0.0,
+      "p_adj": 0.0,
+      "significant": true
+    }
+  ],
+  "fdr": {
+    "alpha": 0.05,
+    "n_tests": 15,
+    "n_reject": 15
+  },
+  "intervals": [
+    {
+      "model": "Item-kNN",
+      "diff": 0.2893,
+      "lo": 0.28197,
+      "hi": 0.296805,
+      "excludes_zero": true,
+      "width": 0.014835
+    },
+    {
+      "model": "ALS matrix factorisation",
+      "diff": 0.016829,
+      "lo": 0.012079,
+      "hi": 0.021514,
+      "excludes_zero": true,
+      "width": 0.009435
+    },
+    {
+      "model": "Content-based",
+      "diff": -0.016251,
+      "lo": -0.021246,
+      "hi": -0.010878,
+      "excludes_zero": true,
+      "width": 0.010368
+    },
+    {
+      "model": "Hybrid",
+      "diff": 0.018408,
+      "lo": 0.014057,
+      "hi": 0.023083,
+      "excludes_zero": true,
+      "width": 0.009026
+    },
+    {
+      "model": "Neural MF",
+      "diff": -0.062956,
+      "lo": -0.067425,
+      "hi": -0.058551,
+      "excludes_zero": true,
+      "width": 0.008874
+    }
+  ],
+  "abtest": {
+    "n_control": 3501,
+    "n_treatment": 3488,
+    "primary_proportion": {
+      "test": "chi-square",
+      "chi2": 1280.314767,
+      "p": 0.0,
+      "dof": 1,
+      "p_control": 0.326478,
+      "p_treatment": 0.753154,
+      "abs_lift": 0.426676,
+      "rel_lift": 1.306904,
+      "ci_lo": 0.405556,
+      "ci_hi": 0.447795
+    },
+    "secondary_mean_control": 0.326478,
+    "secondary_mean_treatment": 0.753154,
+    "secondary_t": 39.591627,
+    "secondary_p": 0.0,
+    "secondary_cohen_d": 0.947093,
+    "required_n_per_arm": 8761,
+    "achieved_power": 1.0
+  },
+  "ab_by_stratum": [
+    {
+      "activity_tercile": "high",
+      "n_control": 1101,
+      "n_treatment": 1100,
+      "p_control": 0.22525,
+      "p_treatment": 0.519091,
+      "abs_lift": 0.293841,
+      "p": 0.0
+    },
+    {
+      "activity_tercile": "low",
+      "n_control": 1868,
+      "n_treatment": 1870,
+      "p_control": 0.400964,
+      "p_treatment": 0.873797,
+      "abs_lift": 0.472833,
+      "p": 0.0
+    },
+    {
+      "activity_tercile": "mid",
+      "n_control": 532,
+      "n_treatment": 518,
+      "p_control": 0.274436,
+      "p_treatment": 0.814672,
+      "abs_lift": 0.540236,
+      "p": 0.0
+    }
+  ],
+  "popularity_bias": [
+    {
+      "popularity_decile": 0,
+      "share_of_recommendations": 0.0985,
+      "share_of_catalogue": 0.100026
+    },
+    {
+      "popularity_decile": 1,
+      "share_of_recommendations": 0.094245,
+      "share_of_catalogue": 0.100026
+    },
+    {
+      "popularity_decile": 2,
+      "share_of_recommendations": 0.096685,
+      "share_of_catalogue": 0.099939
+    },
+    {
+      "popularity_decile": 3,
+      "share_of_recommendations": 0.090708,
+      "share_of_catalogue": 0.100026
+    },
+    {
+      "popularity_decile": 4,
+      "share_of_recommendations": 0.094074,
+      "share_of_catalogue": 0.100026
+    },
+    {
+      "popularity_decile": 5,
+      "share_of_recommendations": 0.097838,
+      "share_of_catalogue": 0.099939
+    },
+    {
+      "popularity_decile": 6,
+      "share_of_recommendations": 0.096287,
+      "share_of_catalogue": 0.100026
+    },
+    {
+      "popularity_decile": 7,
+      "share_of_recommendations": 0.09886,
+      "share_of_catalogue": 0.099939
+    },
+    {
+      "popularity_decile": 8,
+      "share_of_recommendations": 0.102529,
+      "share_of_catalogue": 0.100026
+    },
+    {
+      "popularity_decile": 9,
+      "share_of_recommendations": 0.130274,
+      "share_of_catalogue": 0.100026
+    }
+  ],
+  "failures": [
+    {
+      "mode": "cold_start_user",
+      "n": 3974,
+      "share_of_failures": 0.639112,
+      "share_of_test": 0.100101,
+      "mean_overprediction": 2.125372,
+      "mean_actual_rating": 2.257423
+    },
+    {
+      "mode": "cold_start_item",
+      "n": 1605,
+      "share_of_failures": 0.258122,
+      "share_of_test": 0.040428,
+      "mean_overprediction": 1.778785,
+      "mean_actual_rating": 2.471651
+    },
+    {
+      "mode": "popularity_bias",
+      "n": 113,
+      "share_of_failures": 0.018173,
+      "share_of_test": 0.002846,
+      "mean_overprediction": 1.639086,
+      "mean_actual_rating": 2.672566
+    },
+    {
+      "mode": "filter_bubble",
+      "n": 112,
+      "share_of_failures": 0.018012,
+      "share_of_test": 0.002821,
+      "mean_overprediction": 1.82475,
+      "mean_actual_rating": 2.598214
+    },
+    {
+      "mode": "temporal_drift",
+      "n": 1,
+      "share_of_failures": 0.000161,
+      "share_of_test": 2.5e-05,
+      "mean_overprediction": 1.571429,
+      "mean_actual_rating": 3.0
+    },
+    {
+      "mode": "catastrophic",
+      "n": 176,
+      "share_of_failures": 0.028305,
+      "share_of_test": 0.004433,
+      "mean_overprediction": 3.378996,
+      "mean_actual_rating": 1.0
+    },
+    {
+      "mode": "other",
+      "n": 237,
+      "share_of_failures": 0.038115,
+      "share_of_test": 0.00597,
+      "mean_overprediction": 1.75731,
+      "mean_actual_rating": 2.654008
+    }
+  ],
+  "case_studies": [
+    {
+      "kind": "successful",
+      "user": "A4NMC6IOKA6IF",
+      "item": "B00G052NFE",
+      "product": "SALE - Best Natural Vitamin C Serum for Your Face with Vitamin E + Hya",
+      "category": "Combinations",
+      "actual_rating": 5.0,
+      "predicted_rating": 5.0,
+      "error": 0.0,
+      "user_history_in_train": 4,
+      "item_ratings_in_train": 6,
+      "item_popularity_pct": 0.456609
+    },
+    {
+      "kind": "successful",
+      "user": "A3RVXETG2AXVT0",
+      "item": "B00B53KQDW",
+      "product": "Bundle Monster Nail Art Stamping Plates Zippered Cosmetic Synthetic Le",
+      "category": "Nail Art Equipment",
+      "actual_rating": 5.0,
+      "predicted_rating": 4.857143,
+      "error": -0.142857,
+      "user_history_in_train": 0,
+      "item_ratings_in_train": 7,
+      "item_popularity_pct": 0.547878
+    },
+    {
+      "kind": "successful",
+      "user": "A27OOFFSP5UDHF",
+      "item": "B000GCKCDW",
+      "product": "Profoot Care Heel Rescue Superior Moisturizing Foot Cream 16 Oz",
+      "category": "Lotions",
+      "actual_rating": 5.0,
+      "predicted_rating": 4.8,
+      "error": -0.2,
+      "user_history_in_train": 0,
+      "item_ratings_in_train": 10,
+      "item_popularity_pct": 0.707284
+    },
+    {
+      "kind": "catastrophic",
+      "user": "A31EW5DKOZF2WB",
+      "item": "B001ET7M84",
+      "product": "Earth Therapeutics Foot Therapy Moisturizing Foot Socks, 1 Pair (Pack ",
+      "category": "Moisturizing Gloves",
+      "actual_rating": 1.0,
+      "predicted_rating": 4.75,
+      "error": 3.75,
+      "user_history_in_train": 11,
+      "item_ratings_in_train": 4,
+      "item_popularity_pct": 0.196654
+    },
+    {
+      "kind": "catastrophic",
+      "user": "A25FX4RJOHPQ5O",
+      "item": "B0028RC5N8",
+      "product": "Urban Decay Eyeshadow Primer Potion .34 fl oz (10 ml)",
+      "category": "Concealer & Base",
+      "actual_rating": 1.0,
+      "predicted_rating": 4.365854,
+      "error": 3.365854,
+      "user_history_in_train": 6,
+      "item_ratings_in_train": 41,
+      "item_popularity_pct": 0.948724
+    },
+    {
+      "kind": "catastrophic",
+      "user": "A2V4DB9LP6AUHR",
+      "item": "B00188IFHS",
+      "product": "WEN by Chaz Dean Lavender Cleansing Conditioner 16 oz",
+      "category": "Conditioners",
+      "actual_rating": 1.0,
+      "predicted_rating": 4.126582,
+      "error": 3.126582,
+      "user_history_in_train": 4,
+      "item_ratings_in_train": 79,
+      "item_popularity_pct": 0.981398
+    },
+    {
+      "kind": "unscoreable_cold_start",
+      "user": "A3UBDVOL5UDIIB",
+      "item": "B00GLS58SO",
+      "product": "John Frieda Precision Foam Hair Color, Glosser Cool Blonde, 6 Fluid Ou",
+      "category": "Highlights",
+      "actual_rating": 3.0,
+      "predicted_rating": 4.180826,
+      "error": 1.180826,
+      "user_history_in_train": 5,
+      "item_ratings_in_train": 0,
+      "item_popularity_pct": 0.0
+    },
+    {
+      "kind": "unscoreable_cold_start",
+      "user": "A250RUL0S744OM",
+      "item": "B00IZQ66V8",
+      "product": "MATRIXYL 3000 - Best Anti-Aging Moisturiser with Matrixyl 3000 - Hypo-",
+      "category": "Oils & Serums",
+      "actual_rating": 5.0,
+      "predicted_rating": 4.180826,
+      "error": -0.819174,
+      "user_history_in_train": 1,
+      "item_ratings_in_train": 0,
+      "item_popularity_pct": 0.0
+    },
+    {
+      "kind": "unscoreable_cold_start",
+      "user": "A2BRGH3B5EN6VB",
+      "item": "B0000CC64W",
+      "product": "Olay Regenerist Daily Regenerating Serum - Fragrance Free Moisturizer ",
+      "category": "Fluids",
+      "actual_rating": 5.0,
+      "predicted_rating": 4.323529,
+      "error": -0.676471,
+      "user_history_in_train": 0,
+      "item_ratings_in_train": 102,
+      "item_popularity_pct": 0.992725
+    },
+    {
+      "kind": "head_of_catalogue",
+      "user": "AWR80FA3IQ633",
+      "item": "B001OMI93S",
+      "product": "Neutrogena Ageless Essentials Continuous Hydration, Night, 1.7 Ounce",
+      "category": "Oils & Serums",
+      "actual_rating": 5.0,
+      "predicted_rating": 4.375887,
+      "error": -0.624113,
+      "user_history_in_train": 2,
+      "item_ratings_in_train": 141,
+      "item_popularity_pct": 0.996689
+    },
+    {
+      "kind": "head_of_catalogue",
+      "user": "ACT7UWXQSZ3EV",
+      "item": "B006L1DNWY",
+      "product": "15pcs Nail Art Painting Pen Brush",
+      "category": "Nail Art Equipment",
+      "actual_rating": 5.0,
+      "predicted_rating": 4.333333,
+      "error": -0.666667,
+      "user_history_in_train": 0,
+      "item_ratings_in_train": 243,
+      "item_popularity_pct": 0.999303
+    },
+    {
+      "kind": "head_of_catalogue",
+      "user": "A1U2HFSCT74J1R",
+      "item": "B004D24818",
+      "product": "Neutrogena Rapid Wrinkle Repair Eye, 0.5  Ounce",
+      "category": "Fluids",
+      "actual_rating": 5.0,
+      "predicted_rating": 3.853774,
+      "error": -1.146226,
+      "user_history_in_train": 11,
+      "item_ratings_in_train": 212,
+      "item_popularity_pct": 0.998911
+    }
+  ],
+  "error_by_segment": [
+    {
+      "activity_tercile": "high",
+      "n": 9165,
+      "mean_error": 0.144405,
+      "rmse": 1.191454,
+      "mean_actual": 4.063284
+    },
+    {
+      "activity_tercile": "low",
+      "n": 12699,
+      "mean_error": 0.037987,
+      "rmse": 1.242923,
+      "mean_actual": 4.199858
+    },
+    {
+      "activity_tercile": "mid",
+      "n": 2755,
+      "mean_error": 0.103444,
+      "rmse": 1.258044,
+      "mean_actual": 4.12559
+    }
+  ],
+  "surrogate_fidelity": {
+    "r2": 0.133358,
+    "pearson_r": 0.43778,
+    "rmse": 0.011178,
+    "n": 20000
+  },
+  "shap": [
+    {
+      "feature": "user_category_entropy",
+      "mean_abs_shap": 0.000991,
+      "mean_shap": -0.000218,
+      "share": 0.281235
+    },
+    {
+      "feature": "user_mainstreamness",
+      "mean_abs_shap": 0.000358,
+      "mean_shap": 7.2e-05,
+      "share": 0.10161
+    },
+    {
+      "feature": "user_n_train",
+      "mean_abs_shap": 0.000272,
+      "mean_shap": 9.8e-05,
+      "share": 0.077302
+    },
+    {
+      "feature": "price_filled",
+      "mean_abs_shap": 0.000257,
+      "mean_shap": 1.4e-05,
+      "share": 0.072986
+    },
+    {
+      "feature": "log_popularity",
+      "mean_abs_shap": 0.000249,
+      "mean_shap": -3.4e-05,
+      "share": 0.070751
+    },
+    {
+      "feature": "days_since_first",
+      "mean_abs_shap": 0.000219,
+      "mean_shap": -2.5e-05,
+      "share": 0.062142
+    },
+    {
+      "feature": "title_len",
+      "mean_abs_shap": 0.000191,
+      "mean_shap": 1.8e-05,
+      "share": 0.054342
+    },
+    {
+      "feature": "mean_rating_train",
+      "mean_abs_shap": 0.00018,
+      "mean_shap": -3.8e-05,
+      "share": 0.051233
+    },
+    {
+      "feature": "days_since_last",
+      "mean_abs_shap": 0.000169,
+      "mean_shap": -8e-06,
+      "share": 0.047946
+    },
+    {
+      "feature": "desc_len",
+      "mean_abs_shap": 0.000157,
+      "mean_shap": 1.3e-05,
+      "share": 0.044636
+    },
+    {
+      "feature": "user_tenure_days",
+      "mean_abs_shap": 0.000151,
+      "mean_shap": 7.2e-05,
+      "share": 0.042951
+    },
+    {
+      "feature": "log_sales_rank",
+      "mean_abs_shap": 0.0001,
+      "mean_shap": 4e-06,
+      "share": 0.028481
+    },
+    {
+      "feature": "n_related",
+      "mean_abs_shap": 7.3e-05,
+      "mean_shap": 7e-06,
+      "share": 0.020733
+    },
+    {
+      "feature": "brand_known",
+      "mean_abs_shap": 4.8e-05,
+      "mean_shap": 1.1e-05,
+      "share": 0.013764
+    },
+    {
+      "feature": "user_rating_sd",
+      "mean_abs_shap": 4.8e-05,
+      "mean_shap": 1.6e-05,
+      "share": 0.013714
+    },
+    {
+      "feature": "user_mean_rating",
+      "mean_abs_shap": 4.7e-05,
+      "mean_shap": 1e-05,
+      "share": 0.013326
+    },
+    {
+      "feature": "n_categories",
+      "mean_abs_shap": 9e-06,
+      "mean_shap": 0.0,
+      "share": 0.002507
+    },
+    {
+      "feature": "price_known",
+      "mean_abs_shap": 1e-06,
+      "mean_shap": 0.0,
+      "share": 0.000341
+    }
+  ],
+  "permutation": [
+    {
+      "feature": "user_category_entropy",
+      "importance": 0.000648,
+      "sd": 4.8e-05,
+      "share": 0.238006
+    },
+    {
+      "feature": "price_filled",
+      "importance": 0.000265,
+      "sd": 1.1e-05,
+      "share": 0.097358
+    },
+    {
+      "feature": "user_mainstreamness",
+      "importance": 0.000254,
+      "sd": 1.4e-05,
+      "share": 0.09313
+    },
+    {
+      "feature": "title_len",
+      "importance": 0.000245,
+      "sd": 1e-05,
+      "share": 0.089967
+    },
+    {
+      "feature": "user_n_train",
+      "importance": 0.000201,
+      "sd": 9e-06,
+      "share": 0.073672
+    },
+    {
+      "feature": "mean_rating_train",
+      "importance": 0.000172,
+      "sd": 1.3e-05,
+      "share": 0.063306
+    },
+    {
+      "feature": "days_since_first",
+      "importance": 0.000156,
+      "sd": 1.1e-05,
+      "share": 0.057244
+    },
+    {
+      "feature": "desc_len",
+      "importance": 0.000149,
+      "sd": 1.7e-05,
+      "share": 0.054686
+    },
+    {
+      "feature": "log_popularity",
+      "importance": 0.000149,
+      "sd": 1.1e-05,
+      "share": 0.054621
+    },
+    {
+      "feature": "days_since_last",
+      "importance": 0.000134,
+      "sd": 8e-06,
+      "share": 0.04919
+    },
+    {
+      "feature": "log_sales_rank",
+      "importance": 9e-05,
+      "sd": 7e-06,
+      "share": 0.033235
+    },
+    {
+      "feature": "user_tenure_days",
+      "importance": 8.5e-05,
+      "sd": 3e-06,
+      "share": 0.031079
+    },
+    {
+      "feature": "n_related",
+      "importance": 6.7e-05,
+      "sd": 6e-06,
+      "share": 0.024747
+    },
+    {
+      "feature": "brand_known",
+      "importance": 4.1e-05,
+      "sd": 5e-06,
+      "share": 0.015044
+    },
+    {
+      "feature": "user_rating_sd",
+      "importance": 3.6e-05,
+      "sd": 2e-06,
+      "share": 0.013383
+    },
+    {
+      "feature": "user_mean_rating",
+      "importance": 2.7e-05,
+      "sd": 1e-06,
+      "share": 0.00991
+    },
+    {
+      "feature": "n_categories",
+      "importance": 3e-06,
+      "sd": 0.0,
+      "share": 0.001285
+    },
+    {
+      "feature": "price_known",
+      "importance": 0.0,
+      "sd": 0.0,
+      "share": 0.000135
+    }
+  ],
+  "ablation": [
+    {
+      "removed": "nothing",
+      "r2": 0.133358,
+      "delta": 0.0
+    },
+    {
+      "removed": "user features",
+      "r2": 0.0821,
+      "delta": -0.051258
+    },
+    {
+      "removed": "item features",
+      "r2": 0.080188,
+      "delta": -0.05317
+    }
+  ],
+  "segment_parity": [
+    {
+      "activity_tercile": "high",
+      "mean": 0.252311,
+      "median": 0.237198,
+      "n": 2201,
+      "gap_vs_best": 0.40427
+    },
+    {
+      "activity_tercile": "low",
+      "mean": 0.656581,
+      "median": 0.680718,
+      "n": 3738,
+      "gap_vs_best": 0.0
+    },
+    {
+      "activity_tercile": "mid",
+      "mean": 0.464668,
+      "median": 0.5,
+      "n": 1050,
+      "gap_vs_best": 0.191913
+    }
+  ],
+  "filter_bubble": {
+    "mean_share_inside": 0.110802,
+    "median_distinct_categories": 9.0,
+    "n_users": 2333
+  },
+  "sentiment_validation": {
+    "pearson_r": 0.393721,
+    "mean_sentiment_by_star": {
+      "1.0": -0.1632,
+      "2.0": 0.0682,
+      "3.0": 0.3336,
+      "4.0": 0.5733,
+      "5.0": 0.6835
+    },
+    "n_by_star": {
+      "1.0": 10526,
+      "2.0": 11456,
+      "3.0": 22248,
+      "4.0": 39741,
+      "5.0": 114531
+    },
+    "mean_high_star": 0.655097,
+    "mean_low_star": -0.042617,
+    "separation": 0.697714
+  },
+  "themes": [
+    {
+      "theme": 0,
+      "share": 0.172125,
+      "mean_rating": 4.11329,
+      "terms": "skin, product, face, use, using, used, products, like, i've, just, acne, really"
+    },
+    {
+      "theme": 1,
+      "share": 0.1712,
+      "mean_rating": 4.148511,
+      "terms": "hair, product, shampoo, use, conditioner, dry, like, using, used, just, products, really"
+    },
+    {
+      "theme": 2,
+      "share": 0.134,
+      "mean_rating": 3.987127,
+      "terms": "brush, use, just, brushes, great, good, like, price, product, don't, work, really"
+    },
+    {
+      "theme": 6,
+      "share": 0.124925,
+      "mean_rating": 4.488693,
+      "terms": "nail, nails, polish, color, love, great, colors, like, coat, product, just, use"
+    },
+    {
+      "theme": 7,
+      "share": 0.11675,
+      "mean_rating": 4.193362,
+      "terms": "color, like, look, product, it's, love, foundation, dark, just, use, skin, really"
+    },
+    {
+      "theme": 3,
+      "share": 0.109675,
+      "mean_rating": 4.204468,
+      "terms": "like, smell, scent, it's, good, smells, soap, product, nice, body, just, really"
+    },
+    {
+      "theme": 5,
+      "share": 0.098825,
+      "mean_rating": 4.386036,
+      "terms": "skin, oil, lotion, use, dry, product, cream, like, face, greasy, moisturizer, hands"
+    },
+    {
+      "theme": 4,
+      "share": 0.0725,
+      "mean_rating": 4.084138,
+      "terms": "hair, iron, mascara, like, lashes, use, it's, dryer, just, really, heat, long"
+    }
+  ],
+  "helpfulness": {
+    "n": 19402,
+    "mean_ratio_positive": 0.810777,
+    "mean_ratio_negative": 0.677019,
+    "corr_sentiment_ratio": 0.224576
+  },
+  "personas": [
+    {
+      "persona": "low activity / low mainstreamness",
+      "n_users": 3032,
+      "median_ratings": 3.0,
+      "mean_rating_given": 4.183421,
+      "median_tenure_days": 74.0,
+      "mean_category_entropy": 1.184865
+    },
+    {
+      "persona": "high activity / high mainstreamness",
+      "n_users": 2769,
+      "median_ratings": 10.0,
+      "mean_rating_given": 4.171404,
+      "median_tenure_days": 593.0,
+      "mean_category_entropy": 2.875774
+    },
+    {
+      "persona": "high activity / mid mainstreamness",
+      "n_users": 2407,
+      "median_ratings": 9.0,
+      "mean_rating_given": 4.188824,
+      "median_tenure_days": 415.0,
+      "mean_category_entropy": 2.85124
+    },
+    {
+      "persona": "mid activity / mid mainstreamness",
+      "n_users": 2347,
+      "median_ratings": 5.0,
+      "mean_rating_given": 4.170737,
+      "median_tenure_days": 238.0,
+      "mean_category_entropy": 2.106971
+    },
+    {
+      "persona": "mid activity / low mainstreamness",
+      "n_users": 2144,
+      "median_ratings": 5.0,
+      "mean_rating_given": 4.203218,
+      "median_tenure_days": 259.0,
+      "mean_category_entropy": 2.092095
+    },
+    {
+      "persona": "mid activity / high mainstreamness",
+      "n_users": 2055,
+      "median_ratings": 5.0,
+      "mean_rating_given": 4.182628,
+      "median_tenure_days": 228.0,
+      "mean_category_entropy": 2.045854
+    },
+    {
+      "persona": "low activity / mid mainstreamness",
+      "n_users": 1792,
+      "median_ratings": 4.0,
+      "mean_rating_given": 4.168304,
+      "median_tenure_days": 141.0,
+      "mean_category_entropy": 1.447175
+    },
+    {
+      "persona": "low activity / high mainstreamness",
+      "n_users": 1722,
+      "median_ratings": 4.0,
+      "mean_rating_given": 4.156988,
+      "median_tenure_days": 128.5,
+      "mean_category_entropy": 1.36548
+    }
+  ],
+  "runtime_sec": 219.42
+}

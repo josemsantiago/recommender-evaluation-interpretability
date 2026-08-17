@@ -4,10 +4,24 @@ Every failed recommendation is assigned to exactly one mode, tested in the order
 config.FAILURE_MODES lists, so the categories partition the failures instead of
 overlapping and double-counting them.
 """
+import hashlib
+
 import numpy as np
 import pandas as pd
 
 import config as C
+
+
+def _pseudonym(uid):
+    """Stable short hash of a reviewer id.
+
+    The source ids are pseudonymous and already public, but the published case
+    studies attach an inference to each one ("this recommendation failed
+    catastrophically"), and pairing a characterisation with an identifier is
+    avoidable. The hash keeps rows traceable inside a run without republishing
+    the identifier alongside the claim.
+    """
+    return "u" + hashlib.sha256(str(uid).encode()).hexdigest()[:10]
 
 
 def classify(row, train_user_counts, train_item_counts, item_last_seen,
@@ -97,7 +111,7 @@ def case_studies(scored, ctx, item_tbl, n_each=3, seed=C.SEED):
         for i in idx:
             r = d.iloc[int(i)]
             out.append({
-                "kind": label, "user": r["user"], "item": r["item"],
+                "kind": label, "user": _pseudonym(r["user"]), "item": r["item"],
                 "product": (title.get(r["item"]) or "")[:70],
                 "category": cat.get(r["item"]),
                 "actual_rating": float(r["rating"]),

@@ -769,7 +769,7 @@
   "case_studies": [
     {
       "kind": "successful",
-      "user": "A4NMC6IOKA6IF",
+      "user": "ua0e9713926",
       "item": "B00G052NFE",
       "product": "SALE - Best Natural Vitamin C Serum for Your Face with Vitamin E + Hya",
       "category": "Combinations",
@@ -782,7 +782,7 @@
     },
     {
       "kind": "successful",
-      "user": "A3RVXETG2AXVT0",
+      "user": "uc8362037bc",
       "item": "B00B53KQDW",
       "product": "Bundle Monster Nail Art Stamping Plates Zippered Cosmetic Synthetic Le",
       "category": "Nail Art Equipment",
@@ -795,7 +795,7 @@
     },
     {
       "kind": "successful",
-      "user": "A27OOFFSP5UDHF",
+      "user": "u5dab6d6759",
       "item": "B000GCKCDW",
       "product": "Profoot Care Heel Rescue Superior Moisturizing Foot Cream 16 Oz",
       "category": "Lotions",
@@ -808,7 +808,7 @@
     },
     {
       "kind": "catastrophic",
-      "user": "A31EW5DKOZF2WB",
+      "user": "u1c83cabcd8",
       "item": "B001ET7M84",
       "product": "Earth Therapeutics Foot Therapy Moisturizing Foot Socks, 1 Pair (Pack ",
       "category": "Moisturizing Gloves",
@@ -821,7 +821,7 @@
     },
     {
       "kind": "catastrophic",
-      "user": "A25FX4RJOHPQ5O",
+      "user": "u5c58bb9e27",
       "item": "B0028RC5N8",
       "product": "Urban Decay Eyeshadow Primer Potion .34 fl oz (10 ml)",
       "category": "Concealer & Base",
@@ -834,7 +834,7 @@
     },
     {
       "kind": "catastrophic",
-      "user": "A2V4DB9LP6AUHR",
+      "user": "u20097a34b9",
       "item": "B00188IFHS",
       "product": "WEN by Chaz Dean Lavender Cleansing Conditioner 16 oz",
       "category": "Conditioners",
@@ -847,7 +847,7 @@
     },
     {
       "kind": "unscoreable_cold_start",
-      "user": "A3UBDVOL5UDIIB",
+      "user": "ub7f98f559c",
       "item": "B00GLS58SO",
       "product": "John Frieda Precision Foam Hair Color, Glosser Cool Blonde, 6 Fluid Ou",
       "category": "Highlights",
@@ -860,7 +860,7 @@
     },
     {
       "kind": "unscoreable_cold_start",
-      "user": "A250RUL0S744OM",
+      "user": "uedc88cc8fd",
       "item": "B00IZQ66V8",
       "product": "MATRIXYL 3000 - Best Anti-Aging Moisturiser with Matrixyl 3000 - Hypo-",
       "category": "Oils & Serums",
@@ -873,7 +873,7 @@
     },
     {
       "kind": "unscoreable_cold_start",
-      "user": "A2BRGH3B5EN6VB",
+      "user": "ub362ccd2c5",
       "item": "B0000CC64W",
       "product": "Olay Regenerist Daily Regenerating Serum - Fragrance Free Moisturizer ",
       "category": "Fluids",
@@ -886,7 +886,7 @@
     },
     {
       "kind": "head_of_catalogue",
-      "user": "AWR80FA3IQ633",
+      "user": "uf2ada73a66",
       "item": "B001OMI93S",
       "product": "Neutrogena Ageless Essentials Continuous Hydration, Night, 1.7 Ounce",
       "category": "Oils & Serums",
@@ -899,7 +899,7 @@
     },
     {
       "kind": "head_of_catalogue",
-      "user": "ACT7UWXQSZ3EV",
+      "user": "u61b723bc6c",
       "item": "B006L1DNWY",
       "product": "15pcs Nail Art Painting Pen Brush",
       "category": "Nail Art Equipment",
@@ -912,7 +912,7 @@
     },
     {
       "kind": "head_of_catalogue",
-      "user": "A1U2HFSCT74J1R",
+      "user": "ub08ff25dbb",
       "item": "B004D24818",
       "product": "Neutrogena Rapid Wrinkle Repair Eye, 0.5  Ounce",
       "category": "Fluids",
@@ -1360,5 +1360,5 @@
       "mean_category_entropy": 1.36548
     }
   ],
-  "runtime_sec": 219.42
+  "runtime_sec": 221.81
 }
